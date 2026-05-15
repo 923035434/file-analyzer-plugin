@@ -1,0 +1,9 @@
+{
+  "name": "file-analyzer-plugin",
+  "version": "1.0.0",
+  "type": "module",
+  "main": ".opencode/plugins/file-analyzer.js",
+  "description": "OpenCode plugin for automatic file analysis - OCR for images, text extraction for documents",
+  "keywords": ["opencode", "ocr", "paddleocr", "file-analysis"],
+  "license": "MIT"
+}
